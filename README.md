@@ -12,6 +12,7 @@ I build web applications with Java, Spring Boot, React, and TypeScript, and deve
 
 | Project | Engineering highlights |
 | --- | --- |
+| **[Voice Automation Hub](https://github.com/saadh472/voice-automation-hub)**<br>Java · Spring Boot · React · TypeScript | Natural-language smart-home control built on an Interpreter + Shared Repository architecture. Sentences become a Composite expression tree, executed through Visitors over a device hierarchy. Handles multi-device commands, scenes and context ("turn it off"). Covered by 72 JUnit tests. |
 | **[Document Processing Pipeline](https://github.com/saadh472/intelligent-document-processing-pipeline)**<br>Java · Spring Boot · React · TypeScript · H2 | A signed-in workspace for PDF, DOCX, and TXT processing, with rule-based classification, live stage updates, and results that persist across restarts. [Walkthrough](https://github.com/saadh472/intelligent-document-processing-pipeline/blob/main/docs/WALKTHROUGH.md) |
 | **[FoodHeaven](https://github.com/saadh472/foodheaven)**<br>Python · Flask · JavaScript · SQLite | Employee records, payroll, and shift scheduling with session authentication and CSRF protection. [Try the fictional-data demo](https://saadh472.github.io/foodheaven/) |
 | **[PressFlow](https://github.com/saadh472/pressflow)**<br>Java · Spring Boot · React · TypeScript · SQLite | A print studio workspace with an editable catalog, server-calculated quotes, production stages, and a demo payment ledger. |
@@ -33,4 +34,8 @@ I build web applications with Java, Spring Boot, React, and TypeScript, and deve
 
 I apply these tools to responsive interfaces, keyboard accessibility, input validation, session authentication, and reliable database transactions.
 
-I'm continuing to strengthen application architecture and test coverage through practical projects.
+## Currently
+
+- Applying software design and architecture patterns (Interpreter, Composite, Visitor, Repository) in full-stack projects
+- Raising test coverage and CI quality across my repositories
+- Open to internships and junior full-stack roles. Reach me on [LinkedIn](https://www.linkedin.com/in/syedmsaad/)
